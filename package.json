@@ -1,5 +1,5 @@
 {
-  "name": "openclaw-dingtalk-group-bot",
+  "name": "dingtalk-group-bot",
   "version": "0.1.0",
   "description": "DingTalk custom group robot channel plugin for OpenClaw",
   "type": "module",
@@ -26,7 +26,7 @@
       "order": 91
     },
     "install": {
-      "npmSpec": "openclaw-dingtalk-group-bot",
+      "npmSpec": "dingtalk-group-bot",
       "defaultChoice": "npm"
     }
   }
