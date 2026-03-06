@@ -1,0 +1,33 @@
+{
+  "name": "openclaw-dingtalk-group-bot",
+  "version": "0.1.0",
+  "description": "DingTalk custom group robot channel plugin for OpenClaw",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jing-ze/openclaw-dingtalk-group-bot.git"
+  },
+  "keywords": ["openclaw", "dingtalk", "chatbot", "plugin", "webhook"],
+  "dependencies": {
+    "zod": "^4.3.6"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "channel": {
+      "id": "dingtalk-group-bot",
+      "label": "DingTalk Group Bot",
+      "selectionLabel": "DingTalk Group Bot (Webhook)",
+      "docsPath": "/channels/dingtalk-group-bot",
+      "docsLabel": "dingtalk-group-bot",
+      "blurb": "Connect a DingTalk custom group robot to OpenClaw with full agent capabilities.",
+      "order": 91
+    },
+    "install": {
+      "npmSpec": "openclaw-dingtalk-group-bot",
+      "defaultChoice": "npm"
+    }
+  }
+}

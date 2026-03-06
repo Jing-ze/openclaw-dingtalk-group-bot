@@ -1,0 +1,9 @@
+{
+  "id": "dingtalk-group-bot",
+  "channels": ["dingtalk-group-bot"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
